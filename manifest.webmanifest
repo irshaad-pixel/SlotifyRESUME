@@ -1,0 +1,14 @@
+{
+  "name": "SlotifyRESUME",
+  "short_name": "SlotifyRESUME",
+  "description": "Check, fix and create a resume that matches the job.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#EEF4FF",
+  "theme_color": "#2B50F5",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
